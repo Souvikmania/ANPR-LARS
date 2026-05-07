@@ -1,0 +1,1 @@
+# ANPR-LARS LARS Scoring Module

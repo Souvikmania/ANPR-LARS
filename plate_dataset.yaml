@@ -1,0 +1,7 @@
+path: ../datasets/plate_detection
+train: train/images
+val: train/images # Using same for simple validation in this quick run
+test: train/images
+
+names:
+  0: license_plate

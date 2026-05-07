@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# AI/ML Models and Checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+*.ckpt
+# (If you want to track some small models, you can explicitly !-ignore them)
+# !models/small_model.pt
+
+# Training runs and outputs
+runs/
+checkpoints/
+
+# Datasets and Cache
+datasets/
+data/
+.cache/
+*cache*/
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# Compressed Files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz
+
+# Node.js (if applicable)
+node_modules/
+
+# Temporary analysis files
+analysis_results.json
+analysis_results_utf8.json

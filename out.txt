@@ -1,0 +1,10 @@
+﻿
+========================================
+      ANPR + LARS INTEGRATED RESULTS
+========================================
+Original OCR:    TEST123
+LARS Corrected:  TEST123
+Risk Level:      MEDIUM_RISK (0.5000)
+Confidence:      0.5458
+========================================
+

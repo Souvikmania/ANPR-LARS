@@ -1,0 +1,804 @@
+
+    <html>
+    <head>
+        <title>ANPR-LARS Evaluation Report</title>
+        <style>
+            body { font-family: 'Segoe UI', sans-serif; margin: 40px; background-color: #f4f7f6; }
+            .container { max-width: 1200px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+            h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+            .stats-box { display: flex; gap: 20px; margin-bottom: 30px; }
+            .stat { flex: 1; padding: 20px; background: #ecf0f1; border-radius: 8px; text-align: center; }
+            .stat-val { font-size: 24px; font-weight: bold; color: #e67e22; }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+            th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+            th { background-color: #3498db; color: white; }
+            .error-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>🏆 ANPR-LARS Performance Report</h1>
+            <p>Generated on: 2026-03-22 03:44:36</p>
+            
+            <div class="stats-box">
+                <div class="stat">
+                    <div>Total Images</div>
+                    <div class="stat-val">83</div>
+                </div>
+                <div class="stat" style="background: #e8f5e9;">
+                    <div>Exact Match Accuracy</div>
+                    <div class="stat-val">16.9%</div>
+                </div>
+                <div class="stat" style="background: #e3f2fd;">
+                    <div>Character Accuracy</div>
+                    <div class="stat-val">70.4%</div>
+                </div>
+            </div>
+
+            <h2>Detailed Results</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>File</th>
+                        <th>Ground Truth</th>
+                        <th>Prediction</th>
+                        <th>Raw OCR</th>
+                        <th>Char-Acc</th>
+                        <th>LARS Risk</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr style="background-color: #f8d7da;">
+            <td>0Y32247446_53.jpg</td>
+            <td><strong>0Y32247446</strong></td>
+            <td>LA1Z146</td>
+            <td>LBLZL46</td>
+            <td>10.0%</td>
+            <td>LOW_RISK (0.142)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>8739MM75HD_34.jpg</td>
+            <td><strong>8739MM75HD</strong></td>
+            <td>3139MH15H1</td>
+            <td>3139MH15HI</td>
+            <td>50.0%</td>
+            <td>LOW_RISK (0.092)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>AC2675N5_80.jpg</td>
+            <td><strong>AC2675N5</strong></td>
+            <td>AN2675N5</td>
+            <td>AC2675N5</td>
+            <td>87.5%</td>
+            <td>LOW_RISK (0.021)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>AP19EQOOC_29.jpg</td>
+            <td><strong>AP19EQOOC</strong></td>
+            <td>AP19EQOOC</td>
+            <td>AP19EQOOC</td>
+            <td>100.0%</td>
+            <td>HIGH_RISK (0.995)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>AP318K3339_67.jpg</td>
+            <td><strong>AP318K3339</strong></td>
+            <td>AP31BK3339</td>
+            <td>AP31BK3339</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.016)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>AP31EA8572_81.jpg</td>
+            <td><strong>AP31EA8572</strong></td>
+            <td>AP31EA8572</td>
+            <td>AP31EA8572</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.062)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>AP3IC69083_66.jpg</td>
+            <td><strong>AP3IC69083</strong></td>
+            <td>AP31CG9083</td>
+            <td>AP31CG9083</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.226)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>APO5BL6339_58.jpg</td>
+            <td><strong>APO5BL6339</strong></td>
+            <td>APO5BL8339</td>
+            <td>APO5BL6339</td>
+            <td>90.0%</td>
+            <td>HIGH_RISK (0.758)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>APO5BL6339_59.jpg</td>
+            <td><strong>APO5BL6339</strong></td>
+            <td>APO5BL8339</td>
+            <td>APO5BL6339</td>
+            <td>90.0%</td>
+            <td>HIGH_RISK (0.758)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>CHO4E3760_20.jpg</td>
+            <td><strong>CHO4E3760</strong></td>
+            <td>CH04E3760</td>
+            <td>CHO4E3760</td>
+            <td>88.9%</td>
+            <td>LOW_RISK (0.082)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>DL3C06758_76.jpg</td>
+            <td><strong>DL3C06758</strong></td>
+            <td>DL3CDS7581</td>
+            <td>DL3C06758</td>
+            <td>70.0%</td>
+            <td>LOW_RISK (0.136)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>DL3CBR7476_33.jpg</td>
+            <td><strong>DL3CBR7476</strong></td>
+            <td>DL3CBR7476</td>
+            <td>DL3CBR7476</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.157)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>DL3CBR7476_77.jpg</td>
+            <td><strong>DL3CBR7476</strong></td>
+            <td>DL3CBR7476</td>
+            <td>DL3CBR7476</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.157)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>DL8C433006_63.jpg</td>
+            <td><strong>DL8C433006</strong></td>
+            <td>DDEC4T300G</td>
+            <td>DLEC4T300G</td>
+            <td>60.0%</td>
+            <td>MEDIUM_RISK (0.560)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>EHR26D0555_22.jpg</td>
+            <td><strong>EHR26D0555</strong></td>
+            <td>ANIHR26DO555</td>
+            <td>INIHR26DO555</td>
+            <td>8.3%</td>
+            <td>HIGH_RISK (0.697)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>ENHIZRUTCSL_52.jpg</td>
+            <td><strong>ENHIZRUTCSL</strong></td>
+            <td>MPT2RIG5</td>
+            <td>MHT2RIG5</td>
+            <td>0.0%</td>
+            <td>HIGH_RISK (0.878)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>F4H007191Z_79.jpg</td>
+            <td><strong>F4H007191Z</strong></td>
+            <td>BHOTDTI917</td>
+            <td>HHOTDT1917</td>
+            <td>20.0%</td>
+            <td>MEDIUM_RISK (0.477)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>FHR26D0555_21.jpg</td>
+            <td><strong>FHR26D0555</strong></td>
+            <td>HR26DO5553</td>
+            <td>HR26DO555</td>
+            <td>20.0%</td>
+            <td>LOW_RISK (0.345)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>FKA29Z9991_25.jpg</td>
+            <td><strong>FKA29Z9991</strong></td>
+            <td>KA292999</td>
+            <td>KA292999</td>
+            <td>20.0%</td>
+            <td>LOW_RISK (0.034)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>FVOBN3515_54.jpg</td>
+            <td><strong>FVOBN3515</strong></td>
+            <td>PYRBNJ2</td>
+            <td>POBBNJ2</td>
+            <td>22.2%</td>
+            <td>HIGH_RISK (0.817)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HMIOBN3525_55.jpg</td>
+            <td><strong>HMIOBN3525</strong></td>
+            <td>MH20BN3525</td>
+            <td>MH2OBN3525</td>
+            <td>60.0%</td>
+            <td>LOW_RISK (0.169)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HPO1H5011_1.jpg</td>
+            <td><strong>HPO1H5011</strong></td>
+            <td>HP3OLH5011</td>
+            <td>HPO1H5011</td>
+            <td>30.0%</td>
+            <td>LOW_RISK (0.173)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HPO1H501_11.jpg</td>
+            <td><strong>HPO1H501</strong></td>
+            <td>HP01H5019</td>
+            <td>HPOIH501</td>
+            <td>77.8%</td>
+            <td>LOW_RISK (0.142)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>HR26BA5137_19.jpg</td>
+            <td><strong>HR26BA5137</strong></td>
+            <td>HR26BA5137</td>
+            <td>HR26BA5137</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.092)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HR26BP3543_37.jpg</td>
+            <td><strong>HR26BP3543</strong></td>
+            <td>HR2GBP3543</td>
+            <td>HR2GBP3543</td>
+            <td>90.0%</td>
+            <td>HIGH_RISK (0.752)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HR26CT6702_56.jpg</td>
+            <td><strong>HR26CT6702</strong></td>
+            <td>HR26CT5702</td>
+            <td>HR26CT5702</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.134)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HR67A910C_12.jpg</td>
+            <td><strong>HR67A910C</strong></td>
+            <td>HR6ZA910</td>
+            <td>HR6ZA910</td>
+            <td>77.8%</td>
+            <td>LOW_RISK (0.227)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HR70060003_51.jpg</td>
+            <td><strong>HR70060003</strong></td>
+            <td>HR70QD0035</td>
+            <td>HR70000035</td>
+            <td>60.0%</td>
+            <td>LOW_RISK (0.218)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HR98FL562D_44.jpg</td>
+            <td><strong>HR98FL562D</strong></td>
+            <td>HR98FZ5622</td>
+            <td>HR98FZ5622</td>
+            <td>80.0%</td>
+            <td>MEDIUM_RISK (0.547)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HRO3AC7339_75.jpg</td>
+            <td><strong>HRO3AC7339</strong></td>
+            <td>HR03AC7339</td>
+            <td>HR03AC7339</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.180)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HRZ5E75560_61.jpg</td>
+            <td><strong>HRZ5E75560</strong></td>
+            <td>MWZSET5560</td>
+            <td>HRZSET5560</td>
+            <td>60.0%</td>
+            <td>LOW_RISK (0.382)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>HRZGDK8337_2.jpg</td>
+            <td><strong>HRZGDK8337</strong></td>
+            <td>HRZGDKB337</td>
+            <td>HRZGDK8337</td>
+            <td>90.0%</td>
+            <td>HIGH_RISK (0.825)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>IHIZDE1433_71.jpg</td>
+            <td><strong>IHIZDE1433</strong></td>
+            <td>MH12DE1433</td>
+            <td>IHTZDE1433</td>
+            <td>70.0%</td>
+            <td>LOW_RISK (0.014)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JA01AU2888_31.jpg</td>
+            <td><strong>JA01AU2888</strong></td>
+            <td>JH01AU2885</td>
+            <td>JH01AU2885</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.330)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>JH01CZ6105_18.jpg</td>
+            <td><strong>JH01CZ6105</strong></td>
+            <td>JH01CZ6105</td>
+            <td>JHO1CZ6105</td>
+            <td>100.0%</td>
+            <td>MEDIUM_RISK (0.618)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JH226L850_47.jpg</td>
+            <td><strong>JH226L850</strong></td>
+            <td>JH22SL8503</td>
+            <td>JH226L850</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.258)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHO5CD6262_43.jpg</td>
+            <td><strong>JHO5CD6262</strong></td>
+            <td>JH0SCD6262</td>
+            <td>JHOSCD6262</td>
+            <td>80.0%</td>
+            <td>MEDIUM_RISK (0.422)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHO5CH3124_46.jpg</td>
+            <td><strong>JHO5CH3124</strong></td>
+            <td>JH05CH3124</td>
+            <td>JHO5CH3124</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.275)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHO5CX3210_48.jpg</td>
+            <td><strong>JHO5CX3210</strong></td>
+            <td>JH05CX3210</td>
+            <td>JHO5CX3210</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.202)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHO5DB9349_39.jpg</td>
+            <td><strong>JHO5DB9349</strong></td>
+            <td>JH0SDB9349</td>
+            <td>JHOSDB9349</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.192)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHOSAD1402_40.jpg</td>
+            <td><strong>JHOSAD1402</strong></td>
+            <td>JH0SAD1402</td>
+            <td>JHOSAD1402</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.278)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHOSBM5544_45.jpg</td>
+            <td><strong>JHOSBM5544</strong></td>
+            <td>JH05BM5544</td>
+            <td>JHO5BM5544</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.157)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHOSC1663_38.jpg</td>
+            <td><strong>JHOSC1663</strong></td>
+            <td>JHOSOCT663</td>
+            <td>JHOSOC1663</td>
+            <td>50.0%</td>
+            <td>HIGH_RISK (0.788)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHOSCX2121_49.jpg</td>
+            <td><strong>JHOSCX2121</strong></td>
+            <td>JH0SCX2126</td>
+            <td>JHOSCX212</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.256)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHOSDB6SZ9_41.jpg</td>
+            <td><strong>JHOSDB6SZ9</strong></td>
+            <td>JHO5OB55ZG</td>
+            <td>JHO5DB65ZG</td>
+            <td>50.0%</td>
+            <td>HIGH_RISK (0.959)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JHOSDR7604_42.jpg</td>
+            <td><strong>JHOSDR7604</strong></td>
+            <td>JH0SDR7604</td>
+            <td>JHOSDR7604</td>
+            <td>90.0%</td>
+            <td>MEDIUM_RISK (0.478)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>JIOSCX2121_50.jpg</td>
+            <td><strong>JIOSCX2121</strong></td>
+            <td>JK0SCX1213</td>
+            <td>JMOSCX121</td>
+            <td>40.0%</td>
+            <td>LOW_RISK (0.186)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>KA02MK7259_14.jpg</td>
+            <td><strong>KA02MK7259</strong></td>
+            <td>KA02MK7259</td>
+            <td>KA02MK7259</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.066)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>KA02MK7259_16.jpg</td>
+            <td><strong>KA02MK7259</strong></td>
+            <td>KA02MK7259</td>
+            <td>KA02MK7259</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.066)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>KA03MG2784_26.jpg</td>
+            <td><strong>KA03MG2784</strong></td>
+            <td>KA03MG2784</td>
+            <td>KA03MG2784</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.225)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>KA41MA6890_32.jpg</td>
+            <td><strong>KA41MA6890</strong></td>
+            <td></td>
+            <td></td>
+            <td>0.0%</td>
+            <td>MEDIUM_RISK (0.634)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>KA51AA3469_36.jpg</td>
+            <td><strong>KA51AA3469</strong></td>
+            <td>KA51DA3469</td>
+            <td>KA510A3469</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.015)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>KA530GL350_17.jpg</td>
+            <td><strong>KA530GL350</strong></td>
+            <td>KA53HG1350</td>
+            <td>KA53HGL350</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.202)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>KIMM7259_74.jpg</td>
+            <td><strong>KIMM7259</strong></td>
+            <td>ML2HZ259</td>
+            <td>II2HZ259</td>
+            <td>37.5%</td>
+            <td>LOW_RISK (0.099)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>M401DE2700_82.jpg</td>
+            <td><strong>M401DE2700</strong></td>
+            <td>MN01DE2700</td>
+            <td>M4O1DE2700</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.054)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>MH20DV2362_23.jpg</td>
+            <td><strong>MH20DV2362</strong></td>
+            <td>MH20DV2362</td>
+            <td>MH20DV2362</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.048)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>MH20EE7598_4.jpg</td>
+            <td><strong>MH20EE7598</strong></td>
+            <td>MH20EE7598</td>
+            <td>MH2OEE7598</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.120)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>MH20EE7602_24.jpg</td>
+            <td><strong>MH20EE7602</strong></td>
+            <td>MH20EE7602</td>
+            <td>MH20EE7602</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.112)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>MH20EJ0364_3.jpg</td>
+            <td><strong>MH20EJ0364</strong></td>
+            <td>MH20EJ0364</td>
+            <td>MH20EJ0364</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.065)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MH2OEE7598_64.jpg</td>
+            <td><strong>MH2OEE7598</strong></td>
+            <td>MH20EE7598</td>
+            <td>MH2OEE7598</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.120)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MH2OEJ0364_0.jpg</td>
+            <td><strong>MH2OEJ0364</strong></td>
+            <td>MH20EJ0364</td>
+            <td>MH20EJ0364</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.065)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MHIZDEIE_72.jpg</td>
+            <td><strong>MHIZDEIE</strong></td>
+            <td>MWLZDEIE</td>
+            <td>MHIZDEIE</td>
+            <td>75.0%</td>
+            <td>HIGH_RISK (0.864)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MHL705851_60.jpg</td>
+            <td><strong>MHL705851</strong></td>
+            <td>MH17D5851</td>
+            <td>MHL705851</td>
+            <td>77.8%</td>
+            <td>LOW_RISK (0.206)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MHO1DE9218_62.jpg</td>
+            <td><strong>MHO1DE9218</strong></td>
+            <td>MH01DE9218</td>
+            <td>MHOTDE9218</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.124)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MHZOEJ0365_78.jpg</td>
+            <td><strong>MHZOEJ0365</strong></td>
+            <td>MH20EJ0365</td>
+            <td>MH2OEJ0365</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.065)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MOWD5675_69.jpg</td>
+            <td><strong>MOWD5675</strong></td>
+            <td>LDZED5675S</td>
+            <td>MOZED5675S</td>
+            <td>0.0%</td>
+            <td>LOW_RISK (0.255)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>MP04CCZGC6_5.jpg</td>
+            <td><strong>MP04CCZGC6</strong></td>
+            <td>MP04CC2688</td>
+            <td>MP04CC2688</td>
+            <td>60.0%</td>
+            <td>LOW_RISK (0.045)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>N10JB5OLA0_68.jpg</td>
+            <td><strong>N10JB5OLA0</strong></td>
+            <td>MP0JB5OG4</td>
+            <td>HI0JB5OG4</td>
+            <td>50.0%</td>
+            <td>HIGH_RISK (0.916)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>NDUP530V9006_10.jpg</td>
+            <td><strong>NDUP530V9006</strong></td>
+            <td>NLUP530Y9006</td>
+            <td>NDUP530V9006</td>
+            <td>83.3%</td>
+            <td>LOW_RISK (0.316)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>OL8CAFS030_6.jpg</td>
+            <td><strong>OL8CAFS030</strong></td>
+            <td>ML8CAF5030</td>
+            <td>OL8CAF5030</td>
+            <td>80.0%</td>
+            <td>LOW_RISK (0.376)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>OL9SC45676_73.jpg</td>
+            <td><strong>OL9SC45676</strong></td>
+            <td>KL95C45376</td>
+            <td>OL95C45676</td>
+            <td>70.0%</td>
+            <td>LOW_RISK (0.118)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>PBIIBV66I9_57.jpg</td>
+            <td><strong>PBIIBV66I9</strong></td>
+            <td>PBIBV66T9G</td>
+            <td>PBIBV66I9G</td>
+            <td>40.0%</td>
+            <td>HIGH_RISK (0.679)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>PBTOCLEC_30.jpg</td>
+            <td><strong>PBTOCLEC</strong></td>
+            <td>PBIOGMLLS</td>
+            <td>PBTOGMLLS</td>
+            <td>33.3%</td>
+            <td>HIGH_RISK (0.994)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>PUKO8AD1191_70.jpg</td>
+            <td><strong>PUKO8AD1191</strong></td>
+            <td>NLUKO8ADL19T</td>
+            <td>NLUKO8AD1191</td>
+            <td>0.0%</td>
+            <td>LOW_RISK (0.215)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>RHO14Y8866_15.jpg</td>
+            <td><strong>RHO14Y8866</strong></td>
+            <td>MHO1AV88S6</td>
+            <td>MHO1AV8866</td>
+            <td>60.0%</td>
+            <td>MEDIUM_RISK (0.435)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>RJ1ZUJ9039_8.jpg</td>
+            <td><strong>RJ1ZUJ9039</strong></td>
+            <td>RJ11UJ9039</td>
+            <td>RJILUJ9039</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.189)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>TN07BL9345_28.jpg</td>
+            <td><strong>TN07BL9345</strong></td>
+            <td>TN07BL9347</td>
+            <td>TN07BL934</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.051)</td>
+        </tr>
+        
+        <tr style="background-color: #d4edda;">
+            <td>TN63DB5481_27.jpg</td>
+            <td><strong>TN63DB5481</strong></td>
+            <td>TN63DB5481</td>
+            <td>TN63DB5481</td>
+            <td>100.0%</td>
+            <td>LOW_RISK (0.088)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>TN9962378_35.jpg</td>
+            <td><strong>TN9962378</strong></td>
+            <td>TN99F2378</td>
+            <td>TN99F2378</td>
+            <td>88.9%</td>
+            <td>LOW_RISK (0.073)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>TR38BYL19J_65.jpg</td>
+            <td><strong>TR38BYL19J</strong></td>
+            <td>JK38BY1191</td>
+            <td>IK388YL191</td>
+            <td>60.0%</td>
+            <td>LOW_RISK (0.304)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>UP32RNSZE_13.jpg</td>
+            <td><strong>UP32RNSZE</strong></td>
+            <td>UP32RM5ZE</td>
+            <td>UP32RN5ZE</td>
+            <td>77.8%</td>
+            <td>LOW_RISK (0.261)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>UP53DV900_7.jpg</td>
+            <td><strong>UP53DV900</strong></td>
+            <td>DNDUP580V900</td>
+            <td>UNDUP530V900</td>
+            <td>8.3%</td>
+            <td>LOW_RISK (0.152)</td>
+        </tr>
+        
+        <tr style="background-color: #f8d7da;">
+            <td>UP78F29543_9.jpg</td>
+            <td><strong>UP78F29543</strong></td>
+            <td>UP78P29543</td>
+            <td>UP78F29543</td>
+            <td>90.0%</td>
+            <td>LOW_RISK (0.084)</td>
+        </tr>
+        
+                </tbody>
+            </table>
+        </div>
+    </body>
+    </html>
+    

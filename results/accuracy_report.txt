@@ -1,0 +1,4 @@
+# FINAL ANPR + LARS Accuracy Evaluation Report
+Total Images:          50
+Exact Match Accuracy:  2.00% (1/50)
+Char-Level Accuracy:   17.45%
